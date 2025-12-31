@@ -8,7 +8,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/svachop/homelab.git
+    repoURL: https://github.com/michalgric/homelab.git
     path: ./charts/metallb
     targetRevision: HEAD
   destination:
